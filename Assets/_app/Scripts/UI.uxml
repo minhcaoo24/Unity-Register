@@ -1,0 +1,15 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="wrapper" style="height: 93%; top: 7%; background-color: rgba(0, 0, 0, 0);">
+        <ui:VisualElement name="name_container" style="width: 100%; left: 10px; height: 5%;">
+            <ui:TextField label="Name" placeholder-text="Enter Name" name="name_textfield" style="position: absolute; width: 100%; left: -1%; top: 32%; height: 54%; color: rgb(0, 0, 0); font-size: 40px; -unity-text-outline-color: rgba(0, 0, 0, 0);"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="age_container" style="width: 100%; height: 5%;">
+            <ui:TextField label="Age" placeholder-text="Enter Age" name="age_textfield" style="width: 100%; height: 54%; color: rgba(0, 0, 0, 0); font-size: 40px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="phonenumber_container" style="width: 100%; height: 5%;">
+            <ui:TextField label="PN" placeholder-text="Enter Phone Number" name="pn_textfield" style="width: 100%; height: 54%; font-size: 40px; -unity-text-outline-color: rgba(0, 0, 0, 0); color: rgba(0, 0, 0, 0);"/>
+        </ui:VisualElement>
+        <ui:Button text="Save" name="save_btn" style="width: 198px; height: 56px; font-size: 35px; -unity-font-style: bold;"/>
+        <ui:Button text="Load" name="load_btn" style="width: 198px; height: 56px; font-size: 35px; -unity-font-style: bold;"/>
+    </ui:VisualElement>
+</ui:UXML>
